@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+&#x20;<div align="center">
 
 # Hi, I'm Youssef Khaled 👋
 
@@ -8,7 +8,7 @@ I build software across the stack — from low-level embedded firmware and commu
 
 
 
-\</div>
+</div>
 
 ---
 
@@ -85,11 +85,11 @@ A selection of projects spanning embedded firmware, connected systems, and appli
 
 ## 📊 GitHub Stats
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YoussefKhaledAhmed&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YoussefKhaledAhmed\&show_icons=true\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="Youssef's GitHub statistics" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefKhaledAhmed&layout=compact&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefKhaledAhmed\&layout=compact\&hide_border=true\&langs_count=8)" alt="Most used programming languages" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YoussefKhaledAhmed&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YoussefKhaledAhmed\&show_icons=true\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="Youssef's GitHub statistics" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefKhaledAhmed&layout=compact&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefKhaledAhmed\&layout=compact\&hide_border=true\&langs_count=8)" alt="Most used programming languages" />
 
-\</div>
+</div>
 
 ## 🤝 Let's Connect
 
@@ -99,8 +99,8 @@ I'm always interested in engineering challenges, embedded software, automotive t
 
 ---
 
-\<div align="center">
+<div align="center">
 
 *Building, learning, and engineering — one project at a time.*
 
-\</div>
+</div>
